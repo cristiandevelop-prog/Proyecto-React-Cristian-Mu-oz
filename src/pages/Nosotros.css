@@ -1,0 +1,48 @@
+.historia {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.historia_imagen {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(16, 43, 87, 0.08);
+}
+
+.historia_texto h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.6rem;
+}
+
+.historia_texto p {
+  font-size: 0.9rem;
+}
+
+.identidad {
+  margin-top: 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.identidad_tarjeta {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(16, 43, 87, 0.08);
+  padding: 1rem 1.1rem;
+  font-size: 0.85rem;
+}
+
+.identidad_tarjeta h3 {
+  color: #2b8acb;
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+@media (max-width: 700px) {
+  .historia {
+    grid-template-columns: 1fr;
+  }
+}
