@@ -1,0 +1,36 @@
+.header {
+  background-color: #173a73;
+  color: #ffffff;
+}
+
+.header_contenido {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1rem 1.25rem;
+}
+
+.header_marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+  text-decoration: none;
+}
+
+.header_logo {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  background-color: #ffffff;
+  border-radius: 50%;
+  padding: 3px;
+}
+
+.header_titulo {
+  color: #ffffff;
+  font-size: 1.6rem;
+}
+
+.header_lema {
+  color: #f5c242;
+  font-size: 0.85rem;
+}
