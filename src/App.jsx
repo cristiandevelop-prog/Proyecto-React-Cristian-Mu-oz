@@ -12,11 +12,9 @@ import "./App.css";
 const App = () => {
   return (
     <div className="app">
-      {/* Componentes fijos: se escriben una sola vez y no cambian al navegar */}
       <Header />
       <Navbar />
 
-      {/* Solo esta parte cambia según la ruta */}
       <div className="app_contenido">
         <Routes>
           <Route path="/" element={<Inicio />} />
