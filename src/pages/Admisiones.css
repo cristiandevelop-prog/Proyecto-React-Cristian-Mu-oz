@@ -1,0 +1,57 @@
+.proceso {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.proceso_imagen {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(16, 43, 87, 0.08);
+}
+
+.proceso h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.6rem;
+}
+
+.proceso_pasos {
+  font-size: 0.85rem;
+}
+
+.documentos {
+  margin-top: 2rem;
+}
+
+.documentos h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.8rem;
+}
+
+.documentos_tabla {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  font-size: 0.85rem;
+  box-shadow: 0 2px 8px rgba(16, 43, 87, 0.08);
+}
+
+.documentos_tabla th {
+  background-color: #173a73;
+  color: #ffffff;
+  text-align: left;
+  padding: 0.6rem 0.75rem;
+  border-right: 1px solid #ffffff;
+}
+
+.documentos_tabla td {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #e3e6ee;
+}
+
+@media (max-width: 700px) {
+  .proceso {
+    grid-template-columns: 1fr;
+  }
+}
